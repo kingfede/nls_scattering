@@ -9,7 +9,8 @@ $$
 
 with $\alpha = 3$ (cubic, intercritical in $d=3$), illustrating **Theorem 1.3** of
 
-> P. D'Ancona, F. Ferri, *Profile theory and scattering for a nonlinear Schrödinger equation with variable coefficients* (preprint).
+[> P. D'Ancona, F. Ferri, *Profile theory and scattering for a nonlinear Schrödinger equation with variable coefficients* (preprint).
+](https://github.com/kingfede/nls_scattering/blob/main/PROFILE_THEORY_AND_SCATTERING_FOR_A_NONLINEAR_SCHRODINGER_EQUATION_WITH_VARIABLE_COEFFICIENTS%20(19).pdf)
 
 The theorem states that, under the hypotheses (M1)–(M6) on $A$, $b$, $V$, every global $H^1$ solution scatters. Its proof (Kenig–Merle: profile decomposition → critical element with precompact flow → magnetic virial identity) is by contradiction and has no direct numerical counterpart; what can be simulated is the conclusion, together with the quantities the proof is built on (the Strichartz norm $\|u\|_{L^pL^q}$, the localized mass, the virial derivative $\Theta'(t)$).
 
